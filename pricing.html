@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans — ARASS Technologies</title>
+    <meta name="description" content="Transparent pricing for ARASS Technologies solutions. Choose from Starter, Professional, or Premium plans with no hidden fees.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="pricing">
+    <div id="navbar-placeholder"></div>
+
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero">
+        <canvas id="page-hero-canvas"></canvas>
+        <div class="container">
+            <nav class="breadcrumb" data-animate="fade-up">
+                <a href="index.html">Home</a>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                <span>Pricing</span>
+            </nav>
+            <h1 class="section-title" data-animate="fade-up" data-delay="100">Transparent <span class="gradient-text">Pricing</span></h1>
+            <p class="section-desc" data-animate="fade-up" data-delay="200">Simple, predictable pricing with no hidden fees. Choose the plan that fits your team's needs and scale effortlessly as you grow.</p>
+        </div>
+    </section>
+
+
+    <!-- ========== PRICING PLANS ========== -->
+    <section class="section">
+        <div class="container">
+
+            <!-- Pricing Toggle -->
+            <div class="pricing-toggle" data-animate="fade-up">
+                <span class="toggle-label active" id="monthly-label">Monthly</span>
+                <button class="toggle-switch" id="pricing-toggle" aria-label="Toggle annual pricing">
+                    <span class="toggle-knob"></span>
+                </button>
+                <span class="toggle-label" id="annual-label">Annual</span>
+                <span class="save-badge">Save 20%</span>
+            </div>
+
+            <!-- Pricing Grid -->
+            <div class="pricing-grid">
+
+                <!-- Starter Plan -->
+                <div class="pricing-card" data-animate="fade-up" data-delay="100">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p class="pricing-audience">Small teams & startups</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price" data-monthly="499" data-annual="399">499</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Up to 5 team members
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            10 GB cloud storage
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Basic analytics dashboard
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Standard email support
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            API access (1,000 calls/day)
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Community forum access
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline btn-full">Get Started</a>
+                </div>
+
+                <!-- Professional Plan (Featured) -->
+                <div class="pricing-card featured" data-animate="fade-up" data-delay="200">
+                    <span class="pricing-popular">Most Popular</span>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <p class="pricing-audience">Growing businesses & teams</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price" data-monthly="1,299" data-annual="1,039">1,299</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Up to 25 team members
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            100 GB cloud storage
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Advanced analytics & reports
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Priority email & chat support
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            API access (50,000 calls/day)
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Custom integrations
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Dedicated account manager
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            AI-powered insights
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary btn-full">Get Started</a>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="pricing-card" data-animate="fade-up" data-delay="300">
+                    <div class="pricing-header">
+                        <h3>Premium</h3>
+                        <p class="pricing-audience">Enterprises & large organizations</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price" data-monthly="3,499" data-annual="2,799">3,499</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Unlimited team members
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            1 TB cloud storage
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Enterprise analytics suite
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            24/7 phone, email & chat support
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Unlimited API access
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            White-label solutions
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Custom SLA & uptime guarantee
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            On-premise deployment option
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Quarterly strategy reviews
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline btn-full">Contact Sales</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== FAQ SECTION ========== -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    FAQ
+                </span>
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                <p class="section-desc">Everything you need to know about our pricing and plans. Can't find what you're looking for? Reach out to our team.</p>
+            </div>
+
+            <div class="faq-list" data-animate="fade-up" data-delay="100">
+
+                <!-- FAQ 1: Billing Cycle -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How does the billing cycle work?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Our billing cycles are straightforward. Monthly plans are billed on the same date each month from your sign-up day. Annual plans are billed once per year upfront and come with a 20% discount compared to the monthly rate. You can switch between billing cycles at any time — if you upgrade mid-cycle, we'll prorate the difference. All invoices are sent via email and accessible through your account dashboard.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2: Free Trial -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Do you offer a free trial?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Yes! We offer a 14-day free trial on all plans with full access to every feature — no credit card required. During the trial, you'll have access to the complete feature set of your chosen plan so you can evaluate whether it's the right fit. At the end of the trial, you can seamlessly transition to a paid plan or let it expire with no obligation.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3: Cancellation -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What is your cancellation policy?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            You can cancel your subscription at any time from your account settings — no questions asked, no cancellation fees. For monthly plans, your access continues until the end of your current billing period. For annual plans, we offer a prorated refund for the remaining unused months if you cancel within the first 90 days. After that, your access continues until the annual period ends. We also provide a 30-day data export window after cancellation.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4: SLA Details -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What are the SLA details and uptime guarantees?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            All plans come with a baseline 99.9% uptime SLA. Our Professional plan includes priority incident response within 4 hours, while the Premium plan guarantees a 99.99% uptime SLA with dedicated incident response within 1 hour. Premium clients also receive service credits if uptime falls below the guaranteed threshold — 10x the prorated downtime cost. Detailed SLA documentation and real-time status monitoring are available on our status page.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 5: Custom Plans -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I get a custom plan tailored to my needs?
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Absolutely. We understand that every organization has unique requirements. If none of our standard plans perfectly align with your needs, our solutions team will work with you to build a custom package. Custom plans can include tailored API limits, dedicated infrastructure, custom integrations, on-premise deployment, specialized compliance certifications, and bespoke training programs. Contact our sales team to start a conversation about your specific requirements.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== CTA SECTION ========== -->
+    <section class="section">
+        <div class="container">
+            <div class="cta-card" data-animate="fade-up">
+                <div class="cta-glow"></div>
+                <h2>Ready to <span class="gradient-text">Get Started?</span></h2>
+                <p>Start your 14-day free trial today. No credit card required. Upgrade, downgrade, or cancel at any time.</p>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-primary btn-lg">
+                        Start Free Trial
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                    <a href="contact.html" class="btn btn-outline btn-lg">Talk to Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-placeholder"></div>
+    <script src="shared.js"></script>
+    <script src="page-animations.js"></script>
+</body>
+</html>
